@@ -1,0 +1,42 @@
+{
+  "moments": [
+    {
+      "alternatives": [
+        {
+          "figure": "low evidence",
+          "low_evidence": true,
+          "option_type": "ask_question",
+          "text": "<user_data>Ask what the decision on their side depends on.</user_data>"
+        },
+        {
+          "figure": "low evidence",
+          "low_evidence": true,
+          "option_type": "avoid",
+          "text": "<user_data>Do not commit to new terms in this reply.</user_data>"
+        },
+        {
+          "figure": "low evidence",
+          "low_evidence": true,
+          "option_type": "next_step",
+          "text": "<user_data>Propose a concrete next step with a date.</user_data>"
+        }
+      ],
+      "dataset": "demo dataset",
+      "figure": "Expected success: 57%",
+      "headline": "<user_data>Answer with a concrete change in scope or terms.</user_data>",
+      "interval": "80% interval: 33–80%",
+      "kind": "competitor_comparison",
+      "low_evidence": false,
+      "moment_id": "id-01",
+      "option_type": "tactic",
+      "precedents_line": "3 precedents",
+      "thread": "id-02",
+      "wait_line": "If you wait 2 days: low evidence",
+      "why": [
+        "<user_data>2026-10-07: Tactic — did not work</user_data>",
+        "<user_data>2026-09-30: Tactic — worked</user_data>",
+        "<user_data>2026-09-23: Tactic — worked</user_data>"
+      ]
+    }
+  ]
+}

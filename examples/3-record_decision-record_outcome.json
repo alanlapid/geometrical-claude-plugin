@@ -1,0 +1,10 @@
+{
+  "record_decision": {
+    "fact_id": "id-01"
+  },
+  "record_outcome": {
+    "decision_id": "id-01",
+    "fact_id": "id-02",
+    "result": "success"
+  }
+}
