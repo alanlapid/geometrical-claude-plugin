@@ -1,7 +1,7 @@
 {
   "name": "geometrical",
   "displayName": "Geometrical",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Work memory and next best options for Claude, backed by the Geometrical app on your Mac.",
   "author": {
     "name": "Geometrical"

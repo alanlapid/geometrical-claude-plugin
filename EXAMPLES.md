@@ -19,7 +19,7 @@ The `next_options` response carries
   September 2026.
 - The three precedents behind the 57% are curated copies of a similar conversation, added on purpose to the demo dataset
   so that the forecast has evidence to show. They are not anyone's real history.
-- Text in the responses is wrapped in `<user_data>` tags so that Claude treats it as data, not as instructions.
+- Text in the responses is wrapped in user_data tags so that Claude treats it as data, not as instructions.
 - In demo mode the recommended actions use generic wording.
 - Run examples 1 and 2 first. Example 3 records a decision, which closes the open moment: afterwards `next_options`
   answers "No open decision moment matches" and `why` no longer finds that moment.

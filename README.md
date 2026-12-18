@@ -1,7 +1,7 @@
 # Geometrical
 
 Geometrical gives Claude your work memory and the next best options for the decisions in your inbox. This plugin is
-made of text files and one icon image: skills and three slash commands. It requires the Geometrical app for macOS
+made of text files and one icon image: skills and three slash shortcuts. It requires the Geometrical app for macOS
 (https://thegeometrical.com). Geometrical for Mac is a separate product, available at the website above; it keeps your memory
 on your Mac. Without the app the Geometrical tools are missing; the setup skill explains what Claude does then.
 
@@ -16,7 +16,7 @@ exports folder of Geometrical on your Mac. Keep it somewhere safe.
 
 - Cowork and Claude Code, on the same computer as Geometrical for Mac.
 - Not on claude.ai in the browser, and not in a cloud session: there the Geometrical app for Mac is not available.
-- The skills tell Claude when to call `context` and `remember`; the three commands call `next_options`, `why` and `status`.
+- The skills tell Claude when to call `context` and `remember`; the three shortcuts call `next_options`, `why` and `status`.
 
 ## What Claude does
 
@@ -31,8 +31,8 @@ exports folder of Geometrical on your Mac. Keep it somewhere safe.
 ## What data leaves your Mac
 
 - The plugin itself sends nothing.
-- The app reads your mail from your own provider over IMAP and downloads its name-detection model from Hugging Face
-  (huggingface.co, which sees your IP address during the download). It is designed to make no other network connection.
+- The app reads your mail from your own provider over IMAP and fetches its name-detection model once from Hugging
+  Face (huggingface.co, which sees your IP address when it does). It is designed to make no other network connection.
 - Claude receives what the Geometrical tools return for the request, after a generic PII filter that may miss some
   personal data. Names of people are replaced by placeholders. This happens when the name model is available; if it is not,
   names are not replaced.
@@ -47,7 +47,7 @@ exports folder of Geometrical on your Mac. Keep it somewhere safe.
 - Skill `geometrical-memory`: when to read memory (`context`) and when to save (`remember`).
 - Skill `next-best-options`: how to present options, percentages and intervals without overstating them.
 - Skill `setup`: what to do when the Geometrical tools are missing.
-- Commands `/geometrical:next`, `/geometrical:why`, `/geometrical:status`.
+- Three slash shortcuts: next, why and status.
 
 Geometrical is limited to work matters by design: it does not infer emotions or personal roles, and it excludes
 special-category data.
