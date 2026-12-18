@@ -16,3 +16,4 @@ interval and a count of precedents.
 - The user decides. After they choose, offer `record_decision` with the moment id and option type; later, ask how
   it ended and use `record_outcome`.
 - Do not invent percentages, precedents or deadlines that the tool did not return.
+- When the user asks what to do, what their options are or how to handle a decision, call `next_options` first.

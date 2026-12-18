@@ -10,8 +10,9 @@ deals, threads, deadlines, prices, criteria, commitments. Do not use it for pers
 
 ## Read
 
-- A hook asks you to call the `geometrical` tool `context` with the user's message before answering. Do it, then
-  answer using what it returns. If it returns nothing relevant, answer normally and do not mention the call.
+- When a message touches customers, deals, threads, deadlines or earlier decisions, call the `geometrical` tool
+  `context` with the user's message before answering, then answer using what it returns. If it returns nothing
+  relevant, answer normally and do not mention the call.
 - Use `why` to show the evidence behind a fact and `active_role` to know which work role the user is in. `search`
   results can include loosely related people and are not ranked by relevance, so do not rely on them to answer a
   question.
@@ -25,3 +26,5 @@ deals, threads, deadlines, prices, criteria, commitments. Do not use it for pers
   Mark what you infer as `inferred`: it waits for the user's review.
 - Say something is saved only after the tool confirmed it.
 - Never save emotions, health, religion, politics, union membership or other personal categories.
+- When the user tells you how an earlier decision turned out, call `record_outcome`.
+- Nothing is saved on its own: call `remember`, `record_decision` or `record_outcome` only in the cases above.

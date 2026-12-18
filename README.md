@@ -1,7 +1,7 @@
 # Geometrical
 
 Geometrical gives Claude your work memory and the next best options for the decisions in your inbox. This plugin is
-made of text files only: skills, three slash commands and one small hook. It requires the Geometrical app for macOS
+made of text files and one icon image: skills and three slash commands. It requires the Geometrical app for macOS
 (https://thegeometrical.com), which keeps your memory on your Mac and serves it to Claude through a local MCP server.
 Without the app the Geometrical tools are missing; the setup skill explains what Claude does then.
 
@@ -30,19 +30,17 @@ Claude Desktop's Auto mode, Claude may act without asking even for tools set to 
   registers in Claude Desktop (checked on a real run).
 - Claude Code: the skills and commands load, but the app does not register its tools there; add the local connector yourself.
 - Not on claude.ai in the browser, and not in a cloud session: there the local tools do not exist.
-- Hooks are not run in plain chat. Without them, the skills and the three commands still tell Claude when to call
-  `context` and `remember`.
+- The skills and the three commands tell Claude when to call `context` and `remember`.
 
-## What the hook does
+## What Claude does
 
-- Before answering, a hook adds one sentence asking Claude to call the Geometrical tool `context` with your message.
-- The hook is the only one in the plugin. It saves nothing by itself.
+- Claude calls `context` when you ask about customers, deals, threads, deadlines or earlier decisions, as the skills
+  describe.
+- Nothing is saved automatically.
 - Claude saves something with `remember` only when you state a decision, a criterion or a work fact, or when you ask
   it to.
-- The switch is in the app, not in the plugin: the Geometrical app on your Mac decides. While you have Pause on in the
-  app's settings page, `remember` saves nothing and tells Claude it is paused. Hooks may run on a remote machine in
-  Cowork, so a plugin setting could not control what is saved on your Mac.
-- The hook reads no files or environment variables and makes no network connection.
+- The switch is in the app, not in the plugin: while you have Pause on in the app's settings page, `remember` saves
+  nothing and tells Claude it is paused.
 
 ## What data leaves your Mac
 
@@ -52,7 +50,7 @@ Claude Desktop's Auto mode, Claude may act without asking even for tools set to 
 - Claude receives what the Geometrical tools return for the request, after a generic PII filter that may miss some
   personal data. Names of people are replaced by placeholders. This happens when the name model is available; if it is not,
   names are not replaced.
-- Geometrical keeps its memory only on your Mac. This does not mean nothing you say leaves it: your Cowork or Claude
+- Geometrical stores its memory only on your Mac. This does not mean nothing you say leaves it: your Cowork or Claude
   Code conversation is processed by Claude in the cloud with or without Geometrical, and what the Geometrical tools
   return becomes part of that conversation.
 - Text you ask Claude to remember: Geometrical stores it on your Mac. The plugin itself does not write to Claude's
