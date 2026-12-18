@@ -9,10 +9,9 @@ the demo dataset; no result is claimed for real use.
 
 ## Try it without a mailbox
 
-Install the Geometrical macOS app and, in the setup window, click **Try with sample data** (or run
-`geometrical demo start`). The app builds the demo dataset locally and keeps it in a folder of its own, removed with
-`geometrical demo stop`, "Delete everything" or the uninstaller. The `next_options` response carries
-`"dataset": "demo dataset"`. The examples below can then be reproduced as written.
+Everything below was run on the demo dataset that ships with Geometrical for Mac. Ask Claude the questions below.
+The `next_options` response carries
+`"dataset": "demo dataset"`. The examples below can be reproduced as written with the demo dataset.
 
 ## Notes on what the demo returns
 
@@ -23,8 +22,7 @@ Install the Geometrical macOS app and, in the setup window, click **Try with sam
 - Text in the responses is wrapped in `<user_data>` tags so that Claude treats it as data, not as instructions.
 - In demo mode the recommended actions use generic wording.
 - Run examples 1 and 2 first. Example 3 records a decision, which closes the open moment: afterwards `next_options`
-  answers "No open decision moment matches" and `why` no longer finds that moment. To go back to the initial state, run
-  `geometrical demo stop` and then `geometrical demo start`.
+  answers "No open decision moment matches" and `why` no longer finds that moment.
 - Geometrical does not write or send emails. "Copy action" on the card is meant to copy the recommended action as text (it creates no email); it has been tested with a stand-in clipboard, not yet with a real click, and if the copy fails the decision is still recorded.
 - "Expected success" is an estimate over past precedents in the dataset, with an 80% interval. With fewer than 3
   precedents the product says "low evidence" instead of a figure.
@@ -68,8 +66,7 @@ decision it returned and the result "success". Response: [`examples/3-record_dec
 **Real response (demo dataset):** each call returns the id of the fact it saved (shown as `id-01`, `id-02`); the
 outcome is linked to the decision (`decision_id` equals the decision's `fact_id`) and carries `"result": "success"`.
 
-*Narration, not captured:* in demo mode, both records are written to the demo dataset only, which is removed with
-`geometrical demo stop`.
+*Narration, not captured:* in demo mode, both records are written to the demo dataset only, which is separate from any real data.
 
 ## The 11 tools
 

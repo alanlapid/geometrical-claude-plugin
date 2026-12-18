@@ -2,35 +2,21 @@
 
 Geometrical gives Claude your work memory and the next best options for the decisions in your inbox. This plugin is
 made of text files and one icon image: skills and three slash commands. It requires the Geometrical app for macOS
-(https://thegeometrical.com), which keeps your memory on your Mac and serves it to Claude through a local MCP server.
-Without the app the Geometrical tools are missing; the setup skill explains what Claude does then.
+(https://thegeometrical.com). Geometrical for Mac is a separate product, available at the website above; it keeps your memory
+on your Mac. Without the app the Geometrical tools are missing; the setup skill explains what Claude does then.
 
-**Requires the Geometrical macOS app; demo mode available, no mailbox needed.** To try it without a mailbox, click "Try with sample data" in the setup window or run `geometrical demo start`.
-
-## First run: "Open Anyway"
-
-Geometrical is not notarized by Apple yet. If macOS blocks the installer or the app the first time, open System Settings > Privacy & Security,
-scroll down to Security, and click "Open Anyway" next to the blocked item; then confirm with your password or Touch ID.
+**Requires the Geometrical macOS app.**
 
 ## Exporting your data
 
 The `export` tool and the settings page write a plain, readable file with no protection: it holds all of your content, as stored, not redacted, saved in the
 exports folder of Geometrical on your Mac. Keep it somewhere safe.
 
-## Tool permissions
-
-If Claude Desktop asks you to approve Geometrical tool calls, we recommend setting the "Read-only tools" group (`context`, `search`, `why`,
-`next_options`, `active_role`, `status`) to "Always allow" in the extension's tool permissions, and leaving the "Write/delete tools" group
-(`remember`, `record_decision`, `record_outcome`, `set_criterion`, `export`, the tools that change your memory) on "Needs approval". Note that in
-Claude Desktop's Auto mode, Claude may act without asking even for tools set to "Needs approval".
-
 ## Where it works
 
-- Claude Cowork, in a session that runs on your computer: the Geometrical tools come from a local MCP server that the app
-  registers in Claude Desktop (checked on a real run).
-- Claude Code: the skills and commands load, but the app does not register its tools there; add the local connector yourself.
-- Not on claude.ai in the browser, and not in a cloud session: there the local tools do not exist.
-- The skills and the three commands tell Claude when to call `context` and `remember`.
+- Cowork and Claude Code, on the same computer as Geometrical for Mac.
+- Not on claude.ai in the browser, and not in a cloud session: there the Geometrical app for Mac is not available.
+- The skills tell Claude when to call `context` and `remember`; the three commands call `next_options`, `why` and `status`.
 
 ## What Claude does
 

@@ -1,6 +1,6 @@
 ---
 name: next-best-options
-description: How to present Geometrical's next best options for a decision, with percentages and intervals, without overstating them. Use after `next_options` or when `context` returns an open decision moment. Requires the Geometrical app for macOS.
+description: How to present Geometrical's next best options for a decision, with percentages and intervals, without overstating them. Use after `next_options`. Requires the Geometrical app for macOS.
 ---
 
 # Next best options
